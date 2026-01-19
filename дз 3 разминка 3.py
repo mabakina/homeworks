@@ -1,0 +1,10 @@
+# разминка 3
+a=input()
+b=input()
+a=set(a)
+b=set(b)
+print(a.intersection(b))
+print(a.difference(b))
+print(b.difference(a))
+alf=set('abcdefghijklmnopqrstuvwxyz')
+print(alf.difference(a.union(b)))
